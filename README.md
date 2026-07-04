@@ -7,8 +7,7 @@ This project was built as an OOPs (Object-Oriented Programming) mini-project, de
 ![Java](https://img.shields.io/badge/Java-17%2B-orange)
 ![SQLite](https://img.shields.io/badge/Database-SQLite-blue)
 ![Swing](https://img.shields.io/badge/UI-Java%20Swing-red)
-![License](https://img.shields.io/badge/License-MIT-green)
-
+![Swing](https://img.shields.io/badge/License-MIT-green).
 ---
 
 ## ✨ Features
@@ -142,10 +141,16 @@ Full definitions and seed data are in [`sql/schema.sql`](sql/schema.sql).
 
 ## 👥 Contributors
 
-- Your Name Here
+- Devikrishna P S
+- Jeslin Giby
 
 ---
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source under the MIT License — free to use, copy,
+modify, and build on, for personal, academic, or commercial purposes, as long as the
+original copyright notice is kept.
+This project was built as part of an OOPs (Object-Oriented Programming) college
+mini-project, demonstrating classes, objects, inheritance, encapsulation, and database
+connectivity (JDBC + SQLite) through a practical shopping cart application.
